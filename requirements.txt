@@ -1,0 +1,5 @@
+PySide6
+google-genai
+python-dotenv
+psutil
+pywin32
